@@ -49,6 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged pull request [#1](https://github.com/ramadhafidz/ramadhafidz/pull/1) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+2. 💪 Opened pull request [#1](https://github.com/ramadhafidz/ramadhafidz/pull/1) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+3. 🎉 Merged pull request [#982](https://github.com/Dittobyte/Recompia/pull/982) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+4. 💪 Opened pull request [#982](https://github.com/Dittobyte/Recompia/pull/982) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+5. 💪 Opened pull request [#981](https://github.com/Dittobyte/Recompia/pull/981) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
