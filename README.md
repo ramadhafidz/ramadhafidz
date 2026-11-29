@@ -4,6 +4,8 @@
   <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI5Xls3sx7IiwyFfadaeLLWrbFiMAJsBuTi_XrtkR5XcTdY2qXNrQNpgXSbHa6DAB2V4EYGHwWuBQHgZXn4xkCd2sGuzedLXeZwHmNsgxcmb1WfjD5wP4Da3En1oyn3yQQSToviEFNkI87bbC0G4F9BZucslZu5QNFAXXyAM3PyPuNewYYxSUDVuwdOxeN/s16000-rw/Mercenary%20Garage%20Blog%20Custom%20Motorcycle%20Design%20Kirokaze%20Tired%20Now%208%20Bit%20Anime%20Cyberpunk%20GIF.webp" alt="Pixel art workspace by Kirokaze" width="100%" />
 </p>
 
+<p align="center"><sub>Banner art by <a href="https://kirokazepixel.tumblr.com/">Kirokaze</a></sub></p>
+
 <p align="center">Full-stack developer. I like shipping boring, reliable software.</p>
 
 <p align="center">
@@ -16,6 +18,8 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=black&style=flat-square" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square" alt="PostgreSQL" />
 </p>
+
+## 📌 About Me
 
 - 🔭 Currently working on: **ghiffarios** — my reproducible NixOS workstation setup
 - 🌱 Currently learning: **React & Next.js**
