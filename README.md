@@ -56,7 +56,7 @@
 <table>
   <tr>
     <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=ramadhafidz&layout=compact&theme=dark&title_color=4ade80&hide_border=true" alt="Coding time, last 7 days" />
+      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=bc029337-9f38-4f1e-9bbd-7c21336c0036&layout=compact&theme=dark&title_color=4ade80&hide_border=true" alt="Coding time, last 7 days" />
     </td>
     <td valign="top">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramadhafidz&layout=compact&theme=dark&title_color=4ade80&hide_border=true&langs_count=8" alt="Most used languages" />
