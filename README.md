@@ -72,4 +72,8 @@
 
 ## Connect With Me
 
-[Instagram](https://instagram.com/hr.ghiffari) · [Reddit](https://reddit.com/user/Ramidzee) · [Discord](https://discord.com/users/631787291655798795) · [Steam](https://steamcommunity.com/id/ramidzee/) · [Email](mailto:hrghiffari@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=flat-square)](https://instagram.com/hr.ghiffari)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?logo=reddit&logoColor=white&style=flat-square)](https://reddit.com/user/Ramidzee)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=flat-square)](https://discord.com/users/631787291655798795)
+[![Steam](https://img.shields.io/badge/Steam-000000?logo=steam&logoColor=white&style=flat-square)](https://steamcommunity.com/id/ramidzee/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=flat-square)](mailto:hrghiffari@gmail.com)
