@@ -22,12 +22,12 @@
 - 💬 Ask me about: web development, Laravel, NixOS
 - 📫 Reach me at: hrghiffari@gmail.com
 
-## Projects
+## 🚀 Projects
 
 - [t-rustyshelf](https://github.com/ramadhafidz/t-rustyshelf) — (T)rustyShelf: a TV-style 3D box-art launcher for emulators, Steam, Epic and PC games, based on Boxshelf. Adds Linux PC games without Steam (Wine / Proton, your whole Epic library via legendary, a PC games folder), game sizes and more.
 - [Recompia](https://github.com/ramidzelab/Recompia) — Fork of [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia): Pokémon Pokopia (Switch 2) recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
@@ -51,12 +51,12 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
 ![Nix](https://img.shields.io/badge/Nix-5277C3?logo=nixos&logoColor=white&style=flat-square)
 
-## Recent Activity
+## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-## Weekly Coding Stats
+## 📊 Weekly Coding Stats
 
 <!--START_SECTION:waka-->
 
@@ -66,6 +66,6 @@ No activity tracked
 
 <!--END_SECTION:waka-->
 
-## Connect With Me
+## 🤝 Connect With Me
 
 [Instagram](https://instagram.com/hr.ghiffari) · [Reddit](https://reddit.com/user/Ramidzee) · [Discord](https://discord.com/users/631787291655798795) · [Steam](https://steamcommunity.com/id/ramidzee/) · [Email](mailto:hrghiffari@gmail.com)
