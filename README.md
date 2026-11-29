@@ -1,6 +1,12 @@
-# Hi, I'm Ramadhafidz
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/71815233?v=4" alt="Hafidz Ramadhan" width="150" />
+</p>
 
-Computer Science student at Sultan Ageng Tirtayasa University, Tangerang, Indonesia. I build web apps and tools, and I like learning new technologies by shipping small projects.
+<h1 align="center">Hi, I'm Hafidz Ramadhan 👋</h1>
+
+<p align="center">Full-stack developer. I like shipping boring, reliable software.</p>
+
+<p align="center">Computer Science student at Sultan Ageng Tirtayasa University, Tangerang, Indonesia.</p>
 
 - 🔭 Currently working on: **ghiffarios** — my reproducible NixOS workstation setup
 - 🌱 Currently learning: **React & Next.js**
