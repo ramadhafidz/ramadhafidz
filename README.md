@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/71815233?v=4" alt="Hafidz Ramadhan" width="150" />
-</p>
+<h1 align="center">Hey 🤖 I'm Hafidz Ramadhan</h1>
 
-<h1 align="center">Hi, I'm Hafidz Ramadhan 👋</h1>
+<p align="center">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI5Xls3sx7IiwyFfadaeLLWrbFiMAJsBuTi_XrtkR5XcTdY2qXNrQNpgXSbHa6DAB2V4EYGHwWuBQHgZXn4xkCd2sGuzedLXeZwHmNsgxcmb1WfjD5wP4Da3En1oyn3yQQSToviEFNkI87bbC0G4F9BZucslZu5QNFAXXyAM3PyPuNewYYxSUDVuwdOxeN/s16000-rw/Mercenary%20Garage%20Blog%20Custom%20Motorcycle%20Design%20Kirokaze%20Tired%20Now%208%20Bit%20Anime%20Cyberpunk%20GIF.webp" alt="Pixel art workspace by Kirokaze" width="100%" />
+</p>
 
 <p align="center">Full-stack developer. I like shipping boring, reliable software.</p>
 
