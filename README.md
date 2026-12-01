@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-2. 🎉 Merged pull request [#981](https://github.com/Dittobyte/Recompia/pull/981) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-3. 🎉 Merged pull request [#1](https://github.com/ramadhafidz/ramadhafidz/pull/1) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
-4. 💪 Opened pull request [#1](https://github.com/ramadhafidz/ramadhafidz/pull/1) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
-5. 🎉 Merged pull request [#982](https://github.com/Dittobyte/Recompia/pull/982) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+1. ⬆️ Pushed to [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+2. 🎉 Merged pull request [#1036](https://github.com/Dittobyte/Recompia/pull/1036) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+3. 💪 Opened pull request [#1036](https://github.com/Dittobyte/Recompia/pull/1036) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+4. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+5. ⬆️ Pushed to [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
