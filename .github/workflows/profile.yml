@@ -401,9 +401,13 @@ jobs:
               return Promise.all(list.map(async (x) => { let avatar = ''; try { const r = await fetch(x.avatar_url + (x.avatar_url.includes('?') ? '&' : '?') + 's=128'); if (r.ok) avatar = 'data:' + (r.headers.get('content-type') || 'image/png') + ';base64,' + Buffer.from(await r.arrayBuffer()).toString('base64') } catch (_) {} return { login: x.login, avatar } }))
             }
             async function waka(user) {
-              const key = process.env.WAKATIME_API_KEY
-              const url = 'https://wakatime.com/api/v1/users/' + (key ? 'current' : encodeURIComponent(user || login)) + '/stats/last_7_days'
-              try { const r = await fetch(url, { headers: key ? { Authorization: 'Basic ' + Buffer.from(key).toString('base64') } : {} }); if (!r.ok) return {}; const x = (await r.json()).data || {}
+              // Public stats endpoint: no auth needed. A plugin API key is
+              // rejected here (403 'API Keys are only for plugins'), so the
+              // old Basic-auth fetch always returned {} and the card stayed
+              // on 'No coding time yet'. The UUID is the user's public
+              // WakaTime id (same one github-readme-stats uses).
+              const url = 'https://api.wakatime.com/api/v1/users/bc029337-9f38-4f1e-9bbd-7c21336c0036/stats/last_7_days'
+              try { const r = await fetch(url); if (!r.ok) return {}; const x = (await r.json()).data || {}
                 return { total: x.human_readable_total, average: x.human_readable_daily_average, languages: (x.languages || []).map((l) => ({ name: l.name, text: l.text, percent: l.percent })) } } catch (_) { return {} }
             }
             async function gist(id) {
