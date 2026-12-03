@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub)
-2. ⬆️ Pushed to [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
-3. 🎉 Merged pull request [#1036](https://github.com/Dittobyte/Recompia/pull/1036) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-4. 💪 Opened pull request [#1036](https://github.com/Dittobyte/Recompia/pull/1036) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-5. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+1. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+2. ⭐ Starred [jeremy-prt/bloub](https://github.com/jeremy-prt/bloub)
+3. ⬆️ Pushed to [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+4. 🎉 Merged pull request [#1036](https://github.com/Dittobyte/Recompia/pull/1036) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+5. 💪 Opened pull request [#1036](https://github.com/Dittobyte/Recompia/pull/1036) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
