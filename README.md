@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged pull request [#1156](https://github.com/Dittobyte/Recompia/pull/1156) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-2. 💪 Opened pull request [#1156](https://github.com/Dittobyte/Recompia/pull/1156) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-3. 💪 Opened pull request [#1](https://github.com/ramidzelab/Recompia/pull/1) in [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
-4. 🎉 Merged pull request [#1152](https://github.com/Dittobyte/Recompia/pull/1152) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-5. 💪 Opened pull request [#1152](https://github.com/Dittobyte/Recompia/pull/1152) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+1. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+2. 🎉 Merged pull request [#1156](https://github.com/Dittobyte/Recompia/pull/1156) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+3. 💪 Opened pull request [#1156](https://github.com/Dittobyte/Recompia/pull/1156) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+4. 💪 Opened pull request [#1](https://github.com/ramidzelab/Recompia/pull/1) in [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+5. 🎉 Merged pull request [#1152](https://github.com/Dittobyte/Recompia/pull/1152) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
