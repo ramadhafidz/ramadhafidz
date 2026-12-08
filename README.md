@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [mollie2999/Aurora](https://github.com/mollie2999/Aurora)
-2. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-3. 🎉 Merged pull request [#3](https://github.com/ramadhafidz/ghiffarios/pull/3) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-4. 💪 Opened pull request [#3](https://github.com/ramadhafidz/ghiffarios/pull/3) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-5. 🎉 Merged pull request [#2](https://github.com/ramadhafidz/ghiffarios/pull/2) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
+1. ⭐ Starred [TkgJamuKeliling/opencode-hop](https://github.com/TkgJamuKeliling/opencode-hop)
+2. ⭐ Starred [mollie2999/Aurora](https://github.com/mollie2999/Aurora)
+3. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
+4. 🎉 Merged pull request [#3](https://github.com/ramadhafidz/ghiffarios/pull/3) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
+5. 💪 Opened pull request [#3](https://github.com/ramadhafidz/ghiffarios/pull/3) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
