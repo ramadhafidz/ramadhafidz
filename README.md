@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [TkgJamuKeliling/opencode-hop](https://github.com/TkgJamuKeliling/opencode-hop)
-2. ⭐ Starred [mollie2999/Aurora](https://github.com/mollie2999/Aurora)
-3. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-4. 🎉 Merged pull request [#3](https://github.com/ramadhafidz/ghiffarios/pull/3) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-5. 💪 Opened pull request [#3](https://github.com/ramadhafidz/ghiffarios/pull/3) in [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
+1. ⭐ Starred [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline)
+2. 🎉 Merged pull request [#1258](https://github.com/Dittobyte/Recompia/pull/1258) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+3. 💪 Opened pull request [#1258](https://github.com/Dittobyte/Recompia/pull/1258) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+4. ⭐ Starred [TkgJamuKeliling/opencode-hop](https://github.com/TkgJamuKeliling/opencode-hop)
+5. ⭐ Starred [mollie2999/Aurora](https://github.com/mollie2999/Aurora)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
