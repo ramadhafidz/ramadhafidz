@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-2. ⭐ Starred [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline)
-3. 🎉 Merged pull request [#1258](https://github.com/Dittobyte/Recompia/pull/1258) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-4. 💪 Opened pull request [#1258](https://github.com/Dittobyte/Recompia/pull/1258) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
-5. ⭐ Starred [TkgJamuKeliling/opencode-hop](https://github.com/TkgJamuKeliling/opencode-hop)
+1. ⭐ Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
+2. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+3. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
+4. ⭐ Starred [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline)
+5. 🎉 Merged pull request [#1258](https://github.com/Dittobyte/Recompia/pull/1258) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
