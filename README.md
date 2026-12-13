@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
-2. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
-3. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-4. ⭐ Starred [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline)
-5. 🎉 Merged pull request [#1258](https://github.com/Dittobyte/Recompia/pull/1258) in [Dittobyte/Recompia](https://github.com/Dittobyte/Recompia)
+1. ⭐ Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+2. ⭐ Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
+3. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+4. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
+5. ⭐ Starred [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
