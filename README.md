@@ -49,11 +49,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-2. ⭐ Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
-3. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
-4. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
-5. ⭐ Starred [florianjsun/google-one-multiline](https://github.com/florianjsun/google-one-multiline)
+1. ⭐ Starred [joshkim456/visi](https://github.com/joshkim456/visi)
+2. ⭐ Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+3. ⭐ Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
+4. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+5. ⬆️ Pushed to [ramadhafidz/ghiffarios](https://github.com/ramadhafidz/ghiffarios)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
