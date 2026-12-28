@@ -114,3 +114,11 @@ test('dynamic profile text keeps the exact layout with live values',()=>{
   assert.equal(computeStreak([{date:'2026-12-27',level:0},
     {date:'2026-12-28',level:0}]),0);
 });
+
+test('followers count comes from the web profile counter',()=>{
+  const {parseFollowers}=require('./update-profile.cjs');
+  const html='<a href="https://github.com/ramadhafidz?tab=followers">'
+    +'<svg></svg>\n<span class="text-bold color-fg-default">21</span>\n followers</a>';
+  assert.equal(parseFollowers(html),21);
+  assert.equal(parseFollowers('<html>no counter</html>'),null);
+});

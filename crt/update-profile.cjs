@@ -102,6 +102,27 @@ async function fetchJson(url, request) {
   return res.json();
 }
 
+function parseFollowers(html) {
+  // The web profile counter can be higher than the API count: followers
+  // whose accounts are suspended or flagged still count on the page but
+  // are hidden from the API list and count.
+  const m = html.match(/tab=followers"[\s\S]{0,3000}?<span[^>]*>([\d,]+)<\/span>\s*followers/);
+  return m ? Number(m[1].replaceAll(',', '')) : null;
+}
+
+async function fetchFollowersWeb(user, request) {
+  try {
+    const res = await request('https://github.com/' + user, {
+      headers: { 'User-Agent': 'crt-readme', 'Accept': 'text/html' },
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) return null;
+    return parseFollowers(await res.text());
+  } catch {
+    return null;
+  }
+}
+
 async function fetchStreak(user, request) {
   try {
     const res = await request('https://github.com/users/' + user + '/contributions', {
@@ -145,7 +166,7 @@ async function update(args, request = fetch) {
     repos: profile.public_repos,
     stars: repos.filter(r => !r.fork)
       .reduce((sum, r) => sum + (r.stargazers_count || 0), 0),
-    followers: profile.followers,
+    followers: (await fetchFollowersWeb(user, request)) ?? profile.followers,
     joined: String(profile.created_at).slice(0, 4),
     streak: await fetchStreak(user, request),
   };
@@ -162,4 +183,4 @@ if (require.main === module) {
     process.exitCode = 1;
   });
 }
-module.exports = { formatProfile, topLanguages, wrapStack, computeStreak, update };
+module.exports = { formatProfile, topLanguages, wrapStack, computeStreak, parseFollowers, update };

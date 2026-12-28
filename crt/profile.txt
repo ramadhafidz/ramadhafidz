@@ -9,7 +9,7 @@ Stack: TypeScript, C#, CSS,
        Docker
 
 Repos: 12      Stars: 2
-Followers: 19  Joined: 2020
+Followers: 21  Joined: 2020
 Streak: 26 days
 
 Powered by: Coffee &
