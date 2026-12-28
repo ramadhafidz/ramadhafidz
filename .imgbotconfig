@@ -1,0 +1,7 @@
+{
+  "aggressiveCompression": false,
+  "ignoredFiles": [
+    "crt-profile.gif",
+    "profile-assets/**"
+  ]
+}
