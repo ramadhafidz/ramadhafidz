@@ -3,10 +3,9 @@
 <p align="center">Full-stack developer. I like shipping boring, reliable software.</p>
 
 <p align="center">
-  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI5Xls3sx7IiwyFfadaeLLWrbFiMAJsBuTi_XrtkR5XcTdY2qXNrQNpgXSbHa6DAB2V4EYGHwWuBQHgZXn4xkCd2sGuzedLXeZwHmNsgxcmb1WfjD5wP4Da3En1oyn3yQQSToviEFNkI87bbC0G4F9BZucslZu5QNFAXXyAM3PyPuNewYYxSUDVuwdOxeN/s16000-rw/Mercenary%20Garage%20Blog%20Custom%20Motorcycle%20Design%20Kirokaze%20Tired%20Now%208%20Bit%20Anime%20Cyberpunk%20GIF.webp" alt="Pixel art workspace by Kirokaze" width="100%" />
+  <img src="./assets/crt-profile.gif" alt="Profil Hafidz Ramadhan bergaya terminal CRT" width="100%" />
 </p>
 
-<p align="center"><sub>Banner art by <a href="https://kirokazepixel.tumblr.com/">Kirokaze</a></sub></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ramadhafidz&style=flat-square&color=blue" alt="Profile views" />

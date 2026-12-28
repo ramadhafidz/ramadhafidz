@@ -1,0 +1,23 @@
+{
+  "username": "",
+  "prompt": "ramadhafidz@nixos:~$",
+  "portrait": "auto",
+  "zoom": 1,
+  "animation": {
+    "sweep": 0.6,
+    "seconds": 6,
+    "blinks": 6
+  },
+  "os": "NixOS",
+  "roleFallback": "Full-stack developer",
+  "stackExtras": [
+    "Laravel",
+    "Next.js",
+    "Docker",
+    "Nix"
+  ],
+  "poweredBy": [
+    "Powered by: Coffee &",
+    "            curiosity"
+  ]
+}

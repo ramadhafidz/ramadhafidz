@@ -1,0 +1,15 @@
+ramadhafidz@nixos
+---------------------------
+Name: Hafidz Ramadhan
+Role: Full-stack developer
+OS: NixOS
+Stack: TypeScript, C#, CSS,
+       Nix, Laravel,
+       Next.js, Docker
+
+Repos: 12      Stars: 2
+Followers: 19  Joined: 2020
+Streak: 25 days
+
+Powered by: Coffee &
+            curiosity
