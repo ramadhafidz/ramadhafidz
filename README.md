@@ -9,8 +9,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ramadhafidz&style=flat-square&color=blue" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/ramadhafidz?style=flat-square&logo=github" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/ramadhafidz?style=flat-square&logo=github" alt="GitHub stars" />
   <img src="https://img.shields.io/badge/From-Indonesia-red?style=flat-square" alt="From Indonesia" />
 </p>
 
