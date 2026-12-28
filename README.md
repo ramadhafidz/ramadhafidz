@@ -46,11 +46,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [sleepyyhctrr/cromaleta](https://github.com/sleepyyhctrr/cromaleta)
-2. ⭐ Starred [joshkim456/visi](https://github.com/joshkim456/visi)
-3. ⭐ Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-4. ⭐ Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
-5. ⬆️ Pushed to [ramidzelab/Recompia](https://github.com/ramidzelab/Recompia)
+1. 🗣 Commented on [#2](https://github.com/ramadhafidz/ramadhafidz/pull/2) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+2. ❌ Closed pull request [#2](https://github.com/ramadhafidz/ramadhafidz/pull/2) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+3. ⭐ Starred [sleepyyhctrr/cromaleta](https://github.com/sleepyyhctrr/cromaleta)
+4. ⭐ Starred [joshkim456/visi](https://github.com/joshkim456/visi)
+5. ⭐ Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
