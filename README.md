@@ -46,11 +46,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2](https://github.com/ramadhafidz/ramadhafidz/pull/2) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
-2. ❌ Closed pull request [#2](https://github.com/ramadhafidz/ramadhafidz/pull/2) in [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
-3. ⭐ Starred [sleepyyhctrr/cromaleta](https://github.com/sleepyyhctrr/cromaleta)
-4. ⭐ Starred [joshkim456/visi](https://github.com/joshkim456/visi)
-5. ⭐ Starred [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+1. ⬆️ Pushed to [ramadhafidz/ramadhafidz](https://github.com/ramadhafidz/ramadhafidz)
+2. 🎉 Merged pull request [#8](https://github.com/Azhriler7/Projek-Uas/pull/8) in [Azhriler7/Projek-Uas](https://github.com/Azhriler7/Projek-Uas)
+3. 💪 Opened pull request [#8](https://github.com/Azhriler7/Projek-Uas/pull/8) in [Azhriler7/Projek-Uas](https://github.com/Azhriler7/Projek-Uas)
+4. ⭐ Starred [Azhriler7/Projek-Uas](https://github.com/Azhriler7/Projek-Uas)
+5. 🍴 Forked [Azhriler7/Projek-Uas](https://github.com/Azhriler7/Projek-Uas)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
