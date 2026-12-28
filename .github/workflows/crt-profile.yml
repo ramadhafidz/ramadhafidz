@@ -1,0 +1,51 @@
+name: CRT profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1 * * *'
+  push:
+    paths:
+      - 'crt/**'
+      - '.github/workflows/crt-profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crt-profile
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install canvas
+        run: npm install --prefix crt --ignore-scripts --no-audit --no-fund --no-package-lock
+      - name: Update dynamic profile text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node crt/update-profile.cjs
+      - name: Build profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node crt/build.cjs
+      - name: Update only the generated image
+        run: |
+          git add -- assets/crt-profile.gif crt/profile.txt
+          if git diff --cached --quiet -- assets/crt-profile.gif crt/profile.txt; then
+            echo "Gambar belum berubah."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update CRT profile" -- assets/crt-profile.gif crt/profile.txt
+          git push
