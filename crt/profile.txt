@@ -8,9 +8,9 @@ Stack: TypeScript, C#, CSS,
        Laravel, Next.js,
        Docker
 
-Repos: 12      Stars: 2
-Followers: 21  Joined: 2020
-Streak: 26 days
+Repos: 13      Stars: 2
+Followers: 20  Joined: 2020
+Streak: 27 days
 
 Powered by: Coffee &
             curiosity
