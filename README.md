@@ -46,11 +46,11 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged pull request [#18](https://github.com/ramadhafidz/fidzpolio/pull/18) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
-2. 💪 Opened pull request [#18](https://github.com/ramadhafidz/fidzpolio/pull/18) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
-3. ⬆️ Pushed to [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
-4. 🎉 Merged pull request [#17](https://github.com/ramadhafidz/fidzpolio/pull/17) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
-5. 💪 Opened pull request [#17](https://github.com/ramadhafidz/fidzpolio/pull/17) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
+1. ⬆️ Pushed to [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
+2. 🎉 Merged pull request [#18](https://github.com/ramadhafidz/fidzpolio/pull/18) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
+3. 💪 Opened pull request [#18](https://github.com/ramadhafidz/fidzpolio/pull/18) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
+4. ⬆️ Pushed to [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
+5. 🎉 Merged pull request [#17](https://github.com/ramadhafidz/fidzpolio/pull/17) in [ramadhafidz/fidzpolio](https://github.com/ramadhafidz/fidzpolio)
 <!--END_SECTION:activity-->
 
 ## Weekly Coding Stats
